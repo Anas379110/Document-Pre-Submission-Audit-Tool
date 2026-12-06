@@ -16,7 +16,7 @@
             <tr v-for="s in rows" :key="s.id" class="clickable" @click="openDetail(s.id)">
               <td>{{ s.reference }}</td><td>{{ s.applicant_name }}</td><td>{{ s.template_name }}</td>
               <td><span class="badge">{{ $t("common." + s.status) }}</span></td>
-              <td><span class="badge" :class="s.overall_result">{{ s.overall_result === "pending" ? $t("common.pending") : s.result === "pass" ? $t("common.pass") : $t("common.fail") }}</span></td>
+              <td><span class="badge" :class="s.overall_result">{{ s.overall_result === "pending" ? $t("common.pending") : s.overall_result === "pass" ? $t("common.pass") : $t("common.fail") }}</span></td>
             </tr>
           </tbody>
         </table>
