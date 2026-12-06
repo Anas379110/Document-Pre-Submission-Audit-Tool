@@ -15,7 +15,7 @@
             <td>{{ r.run_by_username }}</td>
             <td>{{ r.checks_total }}</td>
             <td>{{ r.checks_failed }}</td>
-            <td><span class="badge" :class="r.overall_result">{{ r.overall_result === "pass" ? $t("common.pass") : $t("common.fail") }}</span></td>
+            <td><span class="badge" :class="r.result">{{ r.result === "pass" ? $t("common.pass") : $t("common.fail") }}</span></td>
           </tr>
         </tbody>
       </table>

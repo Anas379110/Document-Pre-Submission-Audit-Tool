@@ -16,7 +16,7 @@
             <tr v-for="s in rows" :key="s.id" class="clickable" @click="openDetail(s.id)">
               <td>{{ s.reference }}</td><td>{{ s.applicant_name }}</td><td>{{ s.template_name }}</td>
               <td><span class="badge">{{ $t("common." + s.status) }}</span></td>
-              <td><span class="badge" :class="s.result">{{ s.result === "pending" ? $t("common.pending") : s.result === "pass" ? $t("common.pass") : $t("common.fail") }}</span></td>
+              <td><span class="badge" :class="s.overall_result">{{ s.overall_result === "pending" ? $t("common.pending") : s.result === "pass" ? $t("common.pass") : $t("common.fail") }}</span></td>
             </tr>
           </tbody>
         </table>
@@ -31,7 +31,7 @@
         <p class="muted">{{ current.template_name }}</p>
         <div class="actions">
           <button class="btn" :disabled="running" @click="runAudit">{{ running ? $t("submissions.running") : $t("submissions.run_audit") }}</button>
-          <button class="btn" :disabled="current.result !== 'pass'" :title="current.result !== 'pass' ? $t('submissions.blocked_submit') : ''" @click="markSubmitted">{{ $t("submissions.submit_final") }}</button>
+          <button class="btn" :disabled="current.overall_result !== 'pass'" :title="current.overall_result !== 'pass' ? $t('submissions.blocked_submit') : ''" @click="markSubmitted">{{ $t("submissions.submit_final") }}</button>
         </div>
       </div>
 

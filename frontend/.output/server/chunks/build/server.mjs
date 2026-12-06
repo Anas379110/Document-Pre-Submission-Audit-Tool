@@ -885,7 +885,7 @@ const _routes = [
   {
     name: "runs",
     path: "/runs",
-    component: () => import('./runs-InFZvDqL.mjs')
+    component: () => import('./runs-0n-uQVjU.mjs')
   },
   {
     name: "audit",
@@ -916,7 +916,7 @@ const _routes = [
   {
     name: "submissions",
     path: "/submissions",
-    component: () => import('./submissions-DrGkvHw5.mjs')
+    component: () => import('./submissions-DJEHhjE7.mjs')
   }
 ];
 const validate = /* @__PURE__ */ defineNuxtRouteMiddleware(async (to) => {
